@@ -2,11 +2,17 @@
 
 ## [0.1.4](https://github.com/quokkify/gh-pages-subdir-action/compare/v0.1.3...v0.1.4) (2026-12-04)
 
+<!-- project-toolkit:release-notes v2 -->
+**At a glance:** 3 internal
 
-### 🧹 Chores
+<details><summary>Internal changes (3 PRs)</summary>
 
-* **template:** update shared project template ([#73](https://github.com/quokkify/gh-pages-subdir-action/issues/73)) ([c6cf5cc](https://github.com/quokkify/gh-pages-subdir-action/commit/c6cf5ccacf33e8827abbf695c7f33cda36883d94))
-* **template:** update shared project template ([#77](https://github.com/quokkify/gh-pages-subdir-action/issues/77)) ([2aa4e6a](https://github.com/quokkify/gh-pages-subdir-action/commit/2aa4e6ab5035aef75bd9c9eaf72e737ea1f820dc))
+**Maintenance**
+
+- **renovate:** adopt the supply-chain hardening and stack grouping presets ([#75](https://github.com/quokkify/gh-pages-subdir-action/pull/75))
+- **template:** update shared project template ([#73](https://github.com/quokkify/gh-pages-subdir-action/pull/73), [#77](https://github.com/quokkify/gh-pages-subdir-action/pull/77))
+
+</details>
 
 ## [0.1.3](https://github.com/quokkify/gh-pages-subdir-action/compare/v0.1.2...v0.1.3) (2026-11-21)
 
