@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.4](https://github.com/quokkify/gh-pages-subdir-action/compare/v0.1.3...v0.1.4) (2026-12-11)
+
+
+### 🧹 Chores
+
+* **template:** update shared project template ([#73](https://github.com/quokkify/gh-pages-subdir-action/issues/73)) ([c6cf5cc](https://github.com/quokkify/gh-pages-subdir-action/commit/c6cf5ccacf33e8827abbf695c7f33cda36883d94))
+* **template:** update shared project template ([#77](https://github.com/quokkify/gh-pages-subdir-action/issues/77)) ([2aa4e6a](https://github.com/quokkify/gh-pages-subdir-action/commit/2aa4e6ab5035aef75bd9c9eaf72e737ea1f820dc))
+* **template:** update shared project template ([#78](https://github.com/quokkify/gh-pages-subdir-action/issues/78)) ([d33f4f4](https://github.com/quokkify/gh-pages-subdir-action/commit/d33f4f4abfa3f92df79483638338d88de8bfb87a))
+
 ## [0.1.3](https://github.com/quokkify/gh-pages-subdir-action/compare/v0.1.2...v0.1.3) (2026-11-21)
 
 <!-- project-toolkit:release-notes v2 -->
