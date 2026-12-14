@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.4](https://github.com/quokkify/gh-pages-subdir-action/compare/v0.1.3...v0.1.4) (2026-12-14)
+
+<!-- project-toolkit:release-notes v2 source=b790a8a8b166f890b79bc0f75156e26a2bba76a7 -->
+**At a glance:** 7 internal
+
+<details><summary>Internal changes (7 PRs)</summary>
+
+**Maintenance**
+
+- **release:** release through the dev to main branch flow ([#81](https://github.com/quokkify/gh-pages-subdir-action/pull/81))
+- **renovate:** adopt the supply-chain hardening and stack grouping presets ([#75](https://github.com/quokkify/gh-pages-subdir-action/pull/75))
+- **template:** update shared project template ([#73](https://github.com/quokkify/gh-pages-subdir-action/pull/73), [#77](https://github.com/quokkify/gh-pages-subdir-action/pull/77)–[#80](https://github.com/quokkify/gh-pages-subdir-action/pull/80))
+
+</details>
+
 ## [0.1.3](https://github.com/quokkify/gh-pages-subdir-action/compare/v0.1.2...v0.1.3) (2026-11-21)
 
 <!-- project-toolkit:release-notes v2 -->
